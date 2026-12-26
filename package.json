@@ -1,0 +1,25 @@
+{
+  "name": "obviously-needed-opencode-context-window-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pick a per-model input window from the OpenCode Desktop prompt toolbar.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gfsaaser24/obviously-needed-opencode-context-window-plugin.git"
+  },
+  "keywords": ["opencode", "opencode-plugin", "context-window"],
+  "type": "module",
+  "exports": {
+    ".": "./server.js",
+    "./rpc": "./rpc.js",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["server.js", "limits.js", "windows.js", "rpc.js", "gui", "docs/picker.png"],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check gui/init.js && node --test && npm pack --dry-run"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.7"
+  }
+}

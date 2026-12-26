@@ -1,0 +1,8 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "obviously-needed-opencode-context-window-plugin"
+name = "Obviously Needed Opencode Context Window Plugin"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.js"
+description = "Choose the input window for the selected model from the prompt toolbar."
+capabilities = ["server-rpc"]
