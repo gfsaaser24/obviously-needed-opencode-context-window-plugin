@@ -10,7 +10,7 @@ Choose how much input a model can use without leaving the chat. Click the token 
 
 ## Install
 
-Use the OpenCode CLI that matches your desktop app. Your Git account needs read access to this private repository.
+Use the OpenCode CLI that matches your desktop app.
 
 ```sh
 opencode plugin add git+https://github.com/gfsaaser24/obviously-needed-opencode-context-window-plugin.git
